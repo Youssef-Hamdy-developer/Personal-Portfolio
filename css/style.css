@@ -91,7 +91,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding-top: clamp(1rem, 1vw, 2rem);
-  padding-bottom: clamp(1rem, 1vw, 2rem);;
+  padding-bottom: clamp(1rem, 1vw, 2rem);
 }
 
 .header-hr {
@@ -122,7 +122,6 @@ body {
   display: flex;
   gap: 2rem;
 }
-
 
 .header nav a {
   color: var(--gray-color);
@@ -188,7 +187,6 @@ body {
   border-radius: 3px;
 }
 
-
 @media (min-width: 992px) {
   .header .links-btn {
     display: none;
@@ -199,20 +197,19 @@ body {
   .header nav {
     display: none;
   }
-    .header .right-links {
+  .header .right-links {
     display: none;
   }
-    .header-hr {
+  .header-hr {
     width: 100%;
   }
 }
-
 
 /* end header  */
 /* start hero section  */
 
 .hero {
-  margin-top: clamp(4rem, 10vw, 8rem);
+  margin-top: clamp(.5rem, 5vw, 8rem);
   margin-bottom: 9rem;
   position: relative;
 }
@@ -228,7 +225,7 @@ body {
 }
 
 .hero-text h1 {
-  font-size: clamp(2rem, 6vw, 4rem);
+  font-size: clamp(1.8rem, 8vw, 4rem);
   margin: 2rem 0 0 0;
 }
 
@@ -236,7 +233,7 @@ body {
   color: var(--gray-color);
   margin-bottom: clamp(1rem, 10vw, 2rem);
   line-height: 1.8;
-  word-spacing: clamp(0, .5vw, 8px);
+  word-spacing: clamp(0, 0.5vw, 8px);
 }
 
 .view-work-btn {
@@ -272,7 +269,6 @@ body {
   align-items: center;
   position: relative;
 }
-
 
 .circle .code-window {
   background-color: #1c1e22;
@@ -378,7 +374,7 @@ body {
   border: 3px solid var(--green-color);
   border-radius: 2.6rem;
   animation: hide both;
-  animation-range:  entry 0% cover 15%;
+  animation-range: entry 0% cover 15%;
   animation-timeline: scroll();
 }
 
@@ -386,7 +382,7 @@ body {
   position: absolute;
   content: "";
   margin: auto;
-  top: .5rem;
+  top: 0.5rem;
   left: 0;
   right: 0;
   width: 8px;
@@ -411,7 +407,7 @@ body {
 
 @keyframes move-down {
   60% {
-    opacity: .5;
+    opacity: 0.5;
   }
 
   100% {
@@ -446,16 +442,23 @@ body {
 }
 
 @media (max-width: 768px) {
+  .hero {
+    min-height: 130dvw;
+  }
+  .hero-text {
+    max-width: 360px;
+  }
+  .hero-text p {
+    font-size: clamp(14px, 4vw, 16px);
+  }
   .hero .container {
     flex-direction: column;
   }
   .scroll-btn {
-    bottom: 32rem;
+    bottom: -1rem;
   }
   .hero-shape .circle {
-    margin: 22rem auto 0;
-    width: 300px;
-    height: 300px;
+    display: none;
   }
   .circle .code-window {
     padding-bottom: 0;
@@ -466,13 +469,6 @@ body {
   .view-work-btn {
     word-spacing: normal;
   }
-}
-
-@media (max-width: 400px) {
-  .hero-text{
-    max-width: 340px;
-  }
-  
 }
 
 /* end hero section  */
@@ -547,7 +543,7 @@ body {
 
 @media (max-width: 768px) {
   .skills-grid {
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }
 }
 
@@ -636,7 +632,7 @@ body {
 
 @media (max-width: 400px) {
   .proj-cards {
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   }
   .card {
     height: fit-content;
@@ -650,7 +646,7 @@ body {
 .contact {
   font-family: "JetBrains Mono", monospace;
   background-color: var(--background-color-2);
-   padding: 6rem 0;
+  padding: 6rem 0;
 }
 
 .contact .container {
@@ -681,7 +677,7 @@ body {
   border: var(--dark-gray-color) solid 1px;
   border-radius: 2rem;
   align-items: center;
-  gap: .7rem;
+  gap: 0.7rem;
 }
 
 .active-btn p {
@@ -690,9 +686,9 @@ body {
 }
 
 .active-btn span {
-  margin-left: .8rem;
-  width: .5rem;
-  height: .5rem;
+  margin-left: 0.8rem;
+  width: 0.5rem;
+  height: 0.5rem;
   border-radius: 50%;
   background-color: var(--green-color);
   animation: pulse 1s alternate infinite;
@@ -715,7 +711,7 @@ body {
   border-radius: 25px;
   border: 1px solid var(--dark-gray-color);
   position: relative;
-  transition: .5s;
+  transition: 0.5s;
 }
 
 .con-link:hover {
@@ -731,7 +727,7 @@ body {
   right: 1.5rem;
   color: var(--green-color);
   transform: rotate(45deg);
-  transition: .5s;
+  transition: 0.5s;
 }
 
 .con-link .con-link-icon {
@@ -774,7 +770,7 @@ footer .container {
 
 footer .container h2 {
   color: var(--white-color);
-  margin: .5rem;
+  margin: 0.5rem;
 }
 
 footer .container a span {
@@ -786,12 +782,11 @@ footer .container a span {
   display: flex;
   justify-content: center;
   align-items: center;
-  animation: jumping .9s infinite alternate;
+  animation: jumping 0.9s infinite alternate;
 }
 
 footer .container a span i {
   color: var(--green-color);
-
 }
 
 footer .container p {
